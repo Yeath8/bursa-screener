@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T15:57:56+00:00",
-  "universe_size": 32,
-  "stage_a_shortlist_size": 2,
+  "generated_at": "2026-12-18T15:54:09+00:00",
+  "universe_size": 31,
+  "stage_a_shortlist_size": 6,
   "qualified_count": 1,
   "qualified_stocks": [
     {
-      "ticker": "5681.KL",
-      "today_close": 19.16,
-      "momentum_pct": 0.99,
-      "volume_ratio": 2.07,
-      "market_cap_rm": 19034578944,
-      "roe_pct": 19.54,
-      "earnings_growth_rm": 105965000.0,
+      "ticker": "6033.KL",
+      "today_close": 17.54,
+      "momentum_pct": 0.34,
+      "volume_ratio": 2.56,
+      "market_cap_rm": 34706960384,
+      "roe_pct": 13.41,
+      "earnings_growth_rm": 266629000.0,
       "reasons": [
         "Big, established company",
         "More people are buying than usual",
