@@ -1,24 +1,7 @@
 {
-  "generated_at": "2026-12-21T19:19:24+00:00",
+  "generated_at": "2026-12-22T17:04:43+00:00",
   "universe_size": 32,
-  "stage_a_shortlist_size": 6,
-  "qualified_count": 1,
-  "qualified_stocks": [
-    {
-      "ticker": "6033.KL",
-      "today_close": 17.54,
-      "momentum_pct": 0.34,
-      "volume_ratio": 2.56,
-      "market_cap_rm": 34786107392,
-      "roe_pct": 13.41,
-      "earnings_growth_rm": 266629000.0,
-      "reasons": [
-        "Big, established company",
-        "More people are buying than usual",
-        "Price has been rising",
-        "Company is profitable and growing",
-        "Good return on shareholders' money"
-      ]
-    }
-  ]
+  "stage_a_shortlist_size": 0,
+  "qualified_count": 0,
+  "qualified_stocks": []
 }
